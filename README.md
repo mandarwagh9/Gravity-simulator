@@ -41,8 +41,8 @@ To run the Gravity Simulator locally, follow these steps:
 1. **Clone the repository**:
 
    ```bash
-   git clone https://github.com/yourusername/gravity-simulator.git
-   cd gravity-simulator
+   git clone https://github.com/mandarwagh9/Gravity-simulator.git
+   cd Gravity-simulator
    ```
 
 2. **Prepare Object Images**:  
@@ -75,7 +75,7 @@ Feel free to contribute to this project! You can report issues, suggest features
 
 ## License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for more details.
+This project is licensed under the MIT License.
 
 ## Acknowledgments
 
